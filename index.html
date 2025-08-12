@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Metadata for SEO -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A sample HTML5 page demonstrating semantic structure, accessibility, and SEO best practices.">
+  <meta name="keywords" content="HTML5, semantic, accessibility, SEO">
+  <meta name="author" content="Your Name">
+
+  <!-- Title -->
+  <title>Semantic HTML5 Demo</title>
+
+  <!-- Favicon (optional) -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- Styles -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background-color: #f9fafb;
+      color: #1f2937;
+    }
+    header, nav, main, footer {
+      padding: 1rem;
+      max-width: 960px;
+      margin: auto;
+    }
+    nav a {
+      margin-right: 1rem;
+      color: #2563eb;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    footer {
+      border-top: 1px solid #d1d5db;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <!-- Site Header -->
+  <header>
+    <h1>Semantic HTML5 Demo</h1>
+    <p>Accessible, SEO-friendly, and structured content example.</p>
+    <nav aria-label="Main Navigation">
+      <a href="#about">About</a>
+      <a href="#articles">Articles</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- About Section -->
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About This Page</h2>
+      <p>This HTML document demonstrates the use of semantic HTML5 elements, accessibility enhancements, and SEO-friendly practices. By using proper tags, we make the content understandable to browsers, assistive technologies, and search engines.</p>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" aria-labelledby="articles-heading">
+      <h2 id="articles-heading">Featured Articles</h2>
+
+      <article aria-labelledby="article-1-title">
+        <h3 id="article-1-title">Why Semantic HTML Matters</h3>
+        <p>Semantic HTML tags like <code>&lt;article&gt;</code> and <code>&lt;section&gt;</code> improve accessibility, SEO, and maintainability. They give meaning to content beyond mere presentation.</p>
+      </article>
+
+      <article aria-labelledby="article-2-title">
+        <h3 id="article-2-title">Accessibility Best Practices</h3>
+        <p>Using descriptive alt text for images, ARIA attributes for navigation, and logical heading hierarchies ensures a better experience for all users, including those relying on screen readers.</p>
+      </article>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <form action="#" method="post" aria-label="Contact Form">
+        <div>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required aria-required="true">
+        </div>
+        <div>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required aria-required="true">
+        </div>
+        <div>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+        </div>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Semantic HTML Demo. All rights reserved.</p>
+  </footer>
+</body>
+</html>
